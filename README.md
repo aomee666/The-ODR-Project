@@ -15,3 +15,7 @@ cool ass shell made by k1ng-nothing07 and me
 LINK:
 
 [https://github.com/k1ng-nothing07/ExpirementalShell](url)
+# GOAL
+make it feel like the Original OpenDarwin
+
+WITHOUT modernizing it  
