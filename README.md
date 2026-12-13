@@ -9,6 +9,9 @@ Project Cuz I'm Board ASL
 thanks k1ng-nothing07 for the shell
 # Link To Shell And Info About It
 cool ass shell made by k1ng-nothing07 and me
+
 (i aint do shi yet but dw about that)
+
 LINK:
+
 [https://github.com/k1ng-nothing07/ExpirementalShell](url)
